@@ -1,6 +1,6 @@
 cask "skillshare-app" do
-  version "0.10.1"
-  sha256 "dbce34301915655c0aed92f6a2d0c3d89d820d266cbf9d9fec3d21223f6574a8"
+  version "0.10.2"
+  sha256 "c410fea09be05a6ae65b4f727e106e789fe03a4ee26168fd4a8d91e12e123ebd"
 
   url "https://github.com/runkids/skillshare-app/releases/download/v#{version}/skillshare_#{version}_aarch64.dmg"
   name "Skillshare App"
