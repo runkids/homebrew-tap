@@ -5,21 +5,21 @@
 class Skillshare < Formula
   desc "Share skills across AI CLI tools"
   homepage "https://github.com/runkids/skillshare"
-  version "0.38.1"
+  version "0.38.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/runkids/skillshare/releases/download/v0.38.1/skillshare_0.38.1_darwin_amd64.tar.gz"
-      sha256 "04b04a118fe8bbaa13cf37fb9bb9afdadfe3a23526e1c7474426db37bf595c10"
+      url "https://github.com/runkids/skillshare/releases/download/v0.38.2/skillshare_0.38.2_darwin_amd64.tar.gz"
+      sha256 "37d7e816eeef8380a6f91a1ffd7cc3863db014ded49386b213cb2d6f1bf95498"
 
       define_method(:install) do
         bin.install "skillshare"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/runkids/skillshare/releases/download/v0.38.1/skillshare_0.38.1_darwin_arm64.tar.gz"
-      sha256 "b187ae74193f0453c0f71fbc4eff4ab3b0f9a061d49de3a465c9dbede4535838"
+      url "https://github.com/runkids/skillshare/releases/download/v0.38.2/skillshare_0.38.2_darwin_arm64.tar.gz"
+      sha256 "653e84de7447095828417723cb4aa0d69b4ec84077af47272beac4445e4ba2a9"
 
       define_method(:install) do
         bin.install "skillshare"
@@ -29,15 +29,15 @@ class Skillshare < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runkids/skillshare/releases/download/v0.38.1/skillshare_0.38.1_linux_amd64.tar.gz"
-      sha256 "71960eac5fdf46ace9294379da0b04dd7ec26d7d140c85fc83761fb6c5715354"
+      url "https://github.com/runkids/skillshare/releases/download/v0.38.2/skillshare_0.38.2_linux_amd64.tar.gz"
+      sha256 "08d37f5ce3658ff87d920920f537d806cbfe3f4579e976fa2eafe36475ac3f74"
       define_method(:install) do
         bin.install "skillshare"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runkids/skillshare/releases/download/v0.38.1/skillshare_0.38.1_linux_arm64.tar.gz"
-      sha256 "2d2cf7928fcbebf08eb975523e49716e93abb18e9bff862fdb5cbf8ce0163df4"
+      url "https://github.com/runkids/skillshare/releases/download/v0.38.2/skillshare_0.38.2_linux_arm64.tar.gz"
+      sha256 "191502dd887b02731fc1723ab5d5a9f4d042de251e19e6c840065315174bbd7d"
       define_method(:install) do
         bin.install "skillshare"
       end
